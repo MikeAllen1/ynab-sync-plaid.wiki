@@ -71,3 +71,7 @@ its YNAB row, rules, logs and undo batches. Nothing is stored anywhere else.
 - **One writer at a time.** Every sync, undo or bootstrap runs under the `SyncLock` Durable Object.
 - **Retire pending rows only when the bank says so**, never on age alone.
 - **Stay inside the free limits**: YNAB is read in a ~5-week window, Plaid items are read once per run.
+
+
+---
+*This page mirrors [`docs/ARCHITECTURE.md`](https://github.com/MikeAllen1/ynab-sync-plaid/blob/main/docs/ARCHITECTURE.md) in the repo.*

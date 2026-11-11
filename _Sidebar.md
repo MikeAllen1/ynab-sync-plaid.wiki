@@ -6,5 +6,8 @@
 - [[4. The worker|4-The-Worker]]
 - [[5. Everyday use|5-Everyday-Use-and-Troubleshooting]]
 
-**Reference**
+**Understand it**
+- [[FAQ]]
+- [[How it works|How-It-Works]]
+- [[Known limitations|Known-Limitations]]
 - [[Architecture]]
